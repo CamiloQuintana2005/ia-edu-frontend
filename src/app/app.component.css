@@ -1,0 +1,182 @@
+/* Fondo general y texto */
+body, .app-bg {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #071032 0%, #0b1f3a 100%);
+  color: #e6eef8;
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Central card */
+.card-wrap, .container, .question-card {
+  width: 100%;
+  max-width: 980px;
+  margin: 20px auto;
+  border-radius: 12px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  padding: 22px;
+  box-shadow: 0 12px 30px rgba(2,6,23,0.6);
+  box-sizing: border-box;
+}
+
+/* Títulos */
+.title, h2, .question, .options label, .answers, .correct-answer {
+  color: #000000; /* negro */
+}
+
+/* Inputs y selects */
+input, select {
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  background-color: #415a77;
+  color: white;
+  font-weight: bold;
+}
+
+/* Botones */
+button, .btn {
+  background-color: #4ea8de;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 14px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+button:hover, .btn:hover {
+  transform: scale(1.05);
+  background-color: #72c3f2;
+}
+
+/* Preguntas */
+.exercise, .question-card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border: 1px solid rgba(255,255,255,0.03);
+  border-radius: 10px;
+  padding: 14px;
+  margin-bottom: 15px;
+}
+
+/* Opciones */
+.options label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.95rem;
+  color: #e6eef8;
+  cursor: pointer;
+}
+
+/* Resultados */
+.result-row, .check-row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.badge.correct {
+  background: #16a34a; /* verde para correctas */
+  color: white;
+  font-weight: bold;
+  border-radius: 999px;
+  padding: 6px 10px;
+}
+
+.badge.wrong {
+  background: #dc2626; /* rojo para incorrectas */
+  color: white;
+  font-weight: bold;
+  border-radius: 999px;
+  padding: 6px 10px;
+}
+
+/* Scorecard */
+.score, .scorecard {
+  text-align: center;
+  font-size: 1.3rem;
+  color: #fff;
+  background: #273a5d;
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+/* Respuesta correcta */
+.correct-answer {
+  color: #f8fafc;
+  font-size: 0.95rem;
+}
+
+/* Letras de las respuestas en negro */
+.options label {
+  color: #000000;
+}
+
+.container h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.controls {
+  display: flex;
+  flex-direction: row;
+  gap: 15px; /* Espacio vertical entre cada elemento */
+  align-items: flex-start; /* Mantiene los textos e inputs alineados a la izquierda */
+  margin-bottom: 10px;
+}
+
+.controls label {
+  margin-top: 1px; /* Espacio adicional antes de cada label */
+}
+
+.controls input {
+  margin-bottom: 1px; /* Espacio entre input y el siguiente label */
+  width: 40%;
+  max-width: 400px;
+}
+
+#count {
+  width: 60px;
+  text-align: center;
+}
+
+.controls button {
+  margin-top: 1px;
+  align-self: flex-start;
+}
+
+.button-right {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+  margin-top: 15px;
+}
+
+/* Botones de comprobar y reiniciar */
+.button-row {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.reset-btn {
+  background-color: #dc2626;
+}
+
+.reset-btn:hover {
+  background-color: #ef4444;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .input-group input, .fill input {
+    width: 100%;
+  }
+}
